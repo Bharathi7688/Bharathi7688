@@ -1,24 +1,25 @@
 <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Bharathidasan%20R&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20and%20Mobile%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Bharathidasan R — Software Engineer"/>
+<a href="https://portfolio-three-phi-15.vercel.app"><img src="assets/banner.svg" width="100%" alt="Bharathidasan R, software engineer in Chennai"/></a>
 
 <a href="https://github.com/Bharathi7688">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=Angular+%2B+TypeScript+on+the+front;REST+APIs+%2B+SQL+on+the+back;Flutter+%26+Dart+for+mobile;Learning+C%23%2C+.NET+Core+%26+Azure;Clean+code.+Clear+UX.+Real+impact." alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=D99200&center=true&vCenter=true&width=620&lines=Angular+%2B+TypeScript+on+the+front;REST+APIs+%2B+SQL+on+the+back;Flutter+%26+Dart+for+mobile;Learning+C%23%2C+.NET+Core+%26+Azure;Clean+code.+Clear+UX.+Real+impact." alt="Typing intro"/>
 </a>
 
 <br/>
 
+<a href="https://portfolio-three-phi-15.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-FFB81C?style=for-the-badge&logo=vercel&logoColor=2b1131" alt="Portfolio website"/></a>
 <a href="https://www.linkedin.com/in/bharathidasan7688/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:bharathiraj7688@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/Bharathi7688?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-<img src="https://komarev.com/ghpvc/?username=Bharathi7688&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Bharathi7688&label=Profile%20Views&color=713a6c&style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/📍%20Chennai,%20India-1e1b4b?style=flat-square" alt="Location"/>
-<img src="https://img.shields.io/badge/💼%20Software%20Engineer%20@%20Tenxity%20Solutions-1e1b4b?style=flat-square" alt="Role"/>
-<img src="https://img.shields.io/badge/🟢%20Open%20to%20collaborate-1e1b4b?style=flat-square" alt="Status"/>
+<img src="https://img.shields.io/badge/📍%20Chennai,%20India-2b1131?style=flat-square" alt="Location"/>
+<img src="https://img.shields.io/badge/💼%20Software%20Engineer%20@%20Tenxity%20Solutions-2b1131?style=flat-square" alt="Role"/>
+<img src="https://img.shields.io/badge/🟢%20Open%20to%20collaborate-2b1131?style=flat-square" alt="Status"/>
 
 <br/><br/>
 
@@ -63,7 +64,7 @@ off_duty:  [♟️ Chess, 📚 Tech reading, 🎨 UI sketching, 🧩 Coding puzz
 <table>
 <tr>
 <td width="80" align="center" valign="top">
-<img src="https://img.shields.io/badge/2025-Now-7c3aed?style=for-the-badge" alt="2025 – Present"/>
+<img src="https://img.shields.io/badge/2025-Now-713a6c?style=for-the-badge" alt="2025 – Present"/>
 </td>
 <td valign="top">
 
@@ -142,21 +143,21 @@ Interactive single-page app teaching Tamil language, history, culture and litera
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-[![Repo](https://img.shields.io/badge/View_Repo-→-7c3aed?style=flat-square)](https://github.com/Bharathi7688/Tamil-World)
+[![Live](https://img.shields.io/badge/Live_Site-→-ffb81c?style=flat-square)](https://tamil-world.vercel.app) [![Repo](https://img.shields.io/badge/View_Repo-→-713a6c?style=flat-square)](https://github.com/Bharathi7688/Tamil-World)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 [Developer Portfolio](https://github.com/Bharathi7688/PORTFOLIO)
+### 🌐 [Developer Portfolio](https://portfolio-three-phi-15.vercel.app)
 Personal portfolio showcasing professional work, projects and skills.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-[![Repo](https://img.shields.io/badge/View_Repo-→-7c3aed?style=flat-square)](https://github.com/Bharathi7688/PORTFOLIO)
+[![Live](https://img.shields.io/badge/Live_Site-→-ffb81c?style=flat-square)](https://portfolio-three-phi-15.vercel.app) [![Repo](https://img.shields.io/badge/View_Repo-→-713a6c?style=flat-square)](https://github.com/Bharathi7688/PORTFOLIO)
 
 </td>
 <td width="50%" valign="top">
@@ -167,7 +168,7 @@ An online learning platform front-end with course listings and a clean, responsi
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-[![Repo](https://img.shields.io/badge/View_Repo-→-7c3aed?style=flat-square)](https://github.com/Bharathi7688/E-Learning-Portal)
+[![Repo](https://img.shields.io/badge/View_Repo-→-713a6c?style=flat-square)](https://github.com/Bharathi7688/E-Learning-Portal)
 
 </td>
 </tr>
@@ -180,7 +181,7 @@ A UI clone of the RedBus ticket-booking experience, focused on layout fidelity.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-[![Repo](https://img.shields.io/badge/View_Repo-→-7c3aed?style=flat-square)](https://github.com/Bharathi7688/RedBus-Clone)
+[![Live](https://img.shields.io/badge/Live_Site-→-ffb81c?style=flat-square)](https://red-bus-clone-umber.vercel.app) [![Repo](https://img.shields.io/badge/View_Repo-→-713a6c?style=flat-square)](https://github.com/Bharathi7688/RedBus-Clone)
 
 </td>
 <td width="50%" valign="top">
@@ -191,7 +192,7 @@ Native Android app built with Kotlin, alongside my Flutter mobile work.
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-[![Repo](https://img.shields.io/badge/View_Repo-→-7c3aed?style=flat-square)](https://github.com/Bharathi7688/My-App)
+[![Repo](https://img.shields.io/badge/View_Repo-→-713a6c?style=flat-square)](https://github.com/Bharathi7688/My-App)
 
 </td>
 </tr>
@@ -222,12 +223,12 @@ Native Android app built with Kotlin, alongside my Flutter mobile work.
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Bharathi7688&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" alt="GitHub stats"/>
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=Bharathi7688&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Bharathi7688&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=ffb81c&icon_color=ffb81c&text_color=c9d1d9&rank_icon=github" alt="GitHub stats"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=Bharathi7688&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ffb81c&text_color=c9d1d9" alt="Top languages"/>
 
-<img width="80%" src="https://streak-stats.demolab.com/?user=Bharathi7688&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa" alt="GitHub streak"/>
+<img width="80%" src="https://streak-stats.demolab.com/?user=Bharathi7688&theme=tokyonight&hide_border=true&background=0d1117&ring=ffb81c&fire=ffb81c&currStreakLabel=ffb81c" alt="GitHub streak"/>
 
-<img width="100%" src="https://ghchart.rshah.org/7c3aed/Bharathi7688" alt="Contribution heatmap"/>
+<img width="100%" src="https://ghchart.rshah.org/713a6c/Bharathi7688" alt="Contribution heatmap"/>
 
 <details>
 <summary>🏆 <b>Trophies</b></summary>
@@ -296,6 +297,6 @@ Native Android app built with Kotlin, alongside my Flutter mobile work.
 
 <sub>⭐ If something here helped or inspired you, a star on a repo means a lot!</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b1131,50:713a6c,100:ffb81c&height=120&section=footer" width="100%" alt=""/>
 
 </div>
